@@ -1,0 +1,19 @@
+{
+  "name": "@hiro/canvas",
+  "version": "1.0.0",
+  "description": "HIROBOT canvas and image helpers",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js"
+  },
+  "files": [
+    "**/*",
+    "LICENSE",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "SEE LICENSE IN LICENSE"
+}
